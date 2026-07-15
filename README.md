@@ -2,6 +2,10 @@
 
 A modern, responsive landing page for a digital marketing/creative agency, built with React and Vite. Features light/dark theming, a custom animated cursor, and smooth sections for services, portfolio, team, and contact.
 
+🔗 Live Link
+
+Live Demo <!-- https://agenct-ai.vercel.app/>
+
 ## Features
 
 - ⚡ **Fast dev experience** powered by Vite
