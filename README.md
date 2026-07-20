@@ -4,7 +4,7 @@ A modern, responsive landing page for a digital marketing/creative agency, built
 
 🔗 Live Link
 
-Live Demo <!-- https://agenct-ai.vercel.app/>
+Live Demo <!-- https://agenct-ai.vercel.app />
 
 ## Features
 
